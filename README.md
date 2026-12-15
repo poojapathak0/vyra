@@ -157,6 +157,6 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
-**Made with ❤️ by the Vyra community**
+
 
 *Transform your ideas into code at the speed of thought.*
